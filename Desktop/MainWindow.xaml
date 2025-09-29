@@ -9,6 +9,13 @@
     <Grid>
         <TextBox HorizontalAlignment="Center" Margin="0,217,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" RenderTransformOrigin="0.471,-1.065"/>
         <Label Content="Логин" HorizontalAlignment="Left" Margin="265,213,0,0" VerticalAlignment="Top"/>
-        <Button Content="Зарегистрироваться" HorizontalAlignment="Center" Margin="0,258,0,0" VerticalAlignment="Top" Height="30" Width="120"/>
+        <Button Content="Зарегистрироваться" HorizontalAlignment="Center" Margin="0,258,0,0" VerticalAlignment="Top" Height="53" Width="233"
+                FontSize="18" Background="#FFF96060" Foreground="White" BorderBrush="#FFF96060" Grid.Column="2">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="3 3 10 10"/>
+                </Style>
+            </Button.Resources >
+        </Button>
     </Grid>
 </Window>

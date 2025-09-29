@@ -7,7 +7,8 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="195,113,0,0" VerticalAlignment="Top"/>
-
+        <TextBox HorizontalAlignment="Center" Margin="0,217,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" RenderTransformOrigin="0.471,-1.065"/>
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="265,213,0,0" VerticalAlignment="Top"/>
+        <Button Content="Зарегистрироваться" HorizontalAlignment="Center" Margin="0,258,0,0" VerticalAlignment="Top" Height="30" Width="120"/>
     </Grid>
 </Window>

@@ -17,5 +17,6 @@
                 </Style>
             </Button.Resources >
         </Button>
+        <Image Margin="270,28,270,255" Source="/логотип.png" Stretch="Fill"/>
     </Grid>
 </Window>
